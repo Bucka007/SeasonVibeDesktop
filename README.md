@@ -25,6 +25,8 @@ SeasonVibeDesktop добавляет живые эффекты поверх ра
 
 **Технологии:** Rust, нативный Win32, Direct3D 11, Direct2D и DirectComposition.
 
+**Один установщик для разных ПК.** Программа автоматически подбирает детализацию эффектов и нагрузку частиц по фактическому времени кадров, затем восстанавливает качество при появлении запаса. Профилей под названия видеокарт нет; энергосбережение включается отдельно.
+
 ## About the project
 
 SeasonVibeDesktop brings animated seasonal effects to your Windows desktop. The current release includes **winter**: snow settles on windows, snowdrifts slowly melt, and frost grows across your screen. The app and installer currently use the name **Snowxz**.
@@ -38,3 +40,5 @@ SeasonVibeDesktop brings animated seasonal effects to your Windows desktop. The 
 **Install:** download `SnowxzSetup.exe`, run the installer and open settings from the snowflake icon in the system tray. Spring, summer and autumn are not enabled in this build.
 
 **Built with:** Rust, native Win32, Direct3D 11, Direct2D and DirectComposition.
+
+**One installer for different PCs.** Effect detail and particle workload adapt to measured frame times and recover when performance headroom returns. There are no GPU-name profiles; energy saving remains a separate option.

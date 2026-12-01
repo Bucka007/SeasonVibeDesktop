@@ -17,6 +17,7 @@ Run the installer and install the application. Open settings and quick actions f
 - A snow-clearing vehicle with a custom image and an option to restore the default model.
 - Screen frosting with ice patterns: wipe with your mouse, adjust intensity and freezing time, or clear it instantly with “Defrost screen”.
 - Light and dark themes, launch at startup, pause during games and videos, and energy saving.
+- One Windows build for different PCs: effect detail and particle workload adapt to measured frame times and recover when performance headroom returns.
 
 ## Built with
 
